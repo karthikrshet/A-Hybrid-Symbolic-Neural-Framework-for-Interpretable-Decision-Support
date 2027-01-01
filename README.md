@@ -290,3 +290,7 @@ python experiments/evaluate_baseline_vs_hybrid.py
 ## Data note
 
 The datasets are **synthetic but structured on real guidance**: ACC/AHA blood-pressure bands, ADA glucose cut-offs, CIBIL bands and FOIR limits, AML/KYC red flags, SRE alert thresholds, and the 75% attendance / 40% pass-mark regulations. Ground truth comes from a noisy latent risk model plus domain policy, with 3% label noise. All outputs are decision support only. They are not medical, financial or legal advice.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
